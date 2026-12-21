@@ -60,6 +60,11 @@ h2{font-size:32px;letter-spacing:-.02em}
 .featured .info{padding:40px}
 .featured .tag{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--accent2);margin-bottom:14px}
 .featured h3{font-size:30px;letter-spacing:-.02em;margin-bottom:10px}
+.featured .head{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+.featured .head img{width:56px;height:56px;border-radius:13px}
+.featured .head h3{margin:0}
+.featured .links{align-items:center}
+.platforms .soon{color:var(--warm);border-color:rgba(255,181,71,.35)}
 .featured p{color:#c3c9d1;margin-bottom:18px}
 .featured ul{list-style:none;display:grid;gap:8px;margin-bottom:22px}
 .featured li{padding-left:22px;position:relative;color:#c3c9d1;font-size:15px}
@@ -171,7 +176,7 @@ footer .about p{color:var(--muted);font-size:14px;margin:8px 0 14px;max-width:30
       <a class="btn" href="https://github.com/navgustavo13" target="_blank" rel="noopener">GitHub</a>
     </div>
     <div class="stats">
-      <div class="stat"><b>3</b><small>apps live on the App Store</small></div>
+      <div class="stat"><b>4</b><small>apps live on the App Store</small></div>
       <div class="stat"><b>6+</b><small>years native iOS</small></div>
       <div class="stat"><b>10</b><small>years .NET / C# backend</small></div>
       <div class="stat"><b>15+</b><small>years in software</small></div>
@@ -188,19 +193,22 @@ footer .about p{color:var(--muted);font-size:14px;margin:8px 0 14px;max-width:30
 
     <article class="featured">
       <div class="info">
-        <span class="tag">New · Featured project</span>
-        <h3>ScoutCromo</h3>
-        <p>A real-time football scouting notebook. Scouts follow 1 to 3 players per match and log every action against a referee-style match clock — fast enough to use without missing the play.</p>
+        <span class="tag">New · Live on the App Store</span>
+        <div class="head"><img src="/scoutcromo-site/icon.png" alt="" width="56" height="56"><h3>ScoutCromo</h3></div>
+        <p>A football scouting notebook for scouts, coaches and youth academies. Follow 1 to 3 players per match and log each action in two taps against a referee-style match clock.</p>
         <ul>
-          <li>Match clock with start, pause, early finish and full time; every action stamped with its minute</li>
-          <li>Per-player stats built live from the logged actions</li>
-          <li>One-handed, fast UI designed for use on the touchline</li>
-          <li>Built test-first: TDD, UI tests and SwiftLint</li>
+          <li>Live capture of 26 action types, with match minute and optional pitch zone</li>
+          <li>Position-based ratings, radar chart, zone map and performance comparison</li>
+          <li>Shareable retro player stickers and PDF reports</li>
+          <li>Works offline with no account; no data collected. Available in 5 languages</li>
+          <li>One product spec, implemented natively on iOS and Android and in React Native, built with TDD</li>
         </ul>
         <div class="platforms">
-          <span>iOS · SwiftUI</span><span>Android · native</span><span>React Native</span><span>Web</span><span>Monorepo</span>
+          <span>iOS · SwiftUI</span><span>React Native · Web</span><span class="soon">Android · Compose · coming soon</span>
         </div>
         <div class="links">
+          <a class="btn primary" style="color:#0e1013" href="https://apps.apple.com/mx/app/scoutcromo/id6846749879" target="_blank" rel="noopener">App Store</a>
+          <a href="https://scoutcromo-react-native.vercel.app" target="_blank" rel="noopener">Try the web version →</a>
           <a href="https://navgustavo13.github.io/scoutcromo-site/" target="_blank" rel="noopener">Project site →</a>
         </div>
       </div>
@@ -308,8 +316,8 @@ footer .about p{color:var(--muted);font-size:14px;margin:8px 0 14px;max-width:30
     <div class="sec-head"><h2>Experience</h2></div>
     <div class="tl">
       <div class="job"><div class="when">Jan 2026 – Present</div><div>
-        <h3>iOS Developer · Independent Products</h3><div class="co">GentleArc · SimuPesos · TramoAfín · ScoutCromo</div>
-        <ul><li>Ship apps end-to-end: architecture, TDD, CI/CD, App Store release.</li><li>ScoutCromo: iOS, Android, React Native and web in one monorepo.</li></ul></div></div>
+        <h3>iOS Developer · Independent Products</h3><div class="co">ScoutCromo · TramoAfín · SimuPesos · GentleArc</div>
+        <ul><li>Shipped 4 apps to the App Store end-to-end: architecture, TDD, CI/CD and release.</li><li>ScoutCromo: native iOS, React Native / web and native Android (coming soon) in one monorepo.</li></ul></div></div>
       <div class="job"><div class="when">Apr 2024 – Jan 2026</div><div>
         <h3>Senior iOS Developer</h3><div class="co">ITCHome — Fintech client</div>
         <ul><li>Money transfers, credit statements and onboarding features.</li><li>Refactored key modules to MVVM + Clean Architecture.</li><li>Integrated Incode identity SDK and REST APIs with JWT auth.</li></ul></div></div>
@@ -355,7 +363,7 @@ footer .about p{color:var(--muted);font-size:14px;margin:8px 0 14px;max-width:30
       <div>
         <h5>Apps</h5>
         <ul>
-          <li><a href="https://navgustavo13.github.io/scoutcromo-site/">ScoutCromo</a></li>
+          <li><a href="https://apps.apple.com/mx/app/scoutcromo/id6846749879">ScoutCromo</a></li>
           <li><a href="https://apps.apple.com/mx/app/pillmate-medication-tracker/id6769806046">GentleArc</a></li>
           <li><a href="https://apps.apple.com/mx/app/simupesos/id6818694137">SimuPesos</a></li>
           <li><a href="https://apps.apple.com/mx/app/tramoaf%C3%ADn-tu-mejor-ruta/id6830732755">TramoAfín</a></li>
