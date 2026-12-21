@@ -128,7 +128,9 @@ h2{font-size:32px;letter-spacing:-.02em}
 .job li{padding-left:16px;position:relative}
 .job li::before{content:"";position:absolute;left:0;top:10px;width:5px;height:5px;border-radius:50%;background:var(--muted)}
 @media(max-width:640px){.job{grid-template-columns:1fr;gap:6px}}
-.edu{margin-top:28px;color:var(--muted);font-size:14.5px}
+.edu{margin-top:40px}
+.edu li b{display:block;color:var(--text);font-weight:600}
+.edu li span{color:var(--muted);font-size:14px}
 
 /* contact */
 .cta{background:#e9ecf0;color:#111;border-radius:26px;padding:56px 32px;text-align:center}
@@ -355,7 +357,7 @@ footer .about p{color:var(--muted);font-size:14px;margin:8px 0 14px;max-width:30
 
 <section id="experience">
   <div class="wrap">
-    <div class="sec-head"><h2>Experience</h2></div>
+    <div class="sec-head"><h2>Experience &amp; education</h2></div>
     <div class="tl">
       <div class="job"><div class="when">Jan 2026 – Present</div><div>
         <h3>iOS Developer · Independent Products</h3><div class="co">ScoutCromo · TramoAfín · SimuPesos · GentleArc</div>
@@ -376,7 +378,22 @@ footer .about p{color:var(--muted);font-size:14px;margin:8px 0 14px;max-width:30
         <h3>.NET / Enterprise Development</h3><div class="co">SEL · Cistel · Seguros del Potosí · Wegoo Interactive · LCI</div>
         <ul><li>10 years of enterprise web apps and data systems with C#, ASP.NET, Entity Framework, SQL Server and Oracle.</li></ul></div></div>
     </div>
-    <p class="edu">B.S. Computer Engineering (UASLP) · M.S. IT Management (Tecmilenio) · iOS Lead Essentials, Essential Developer (2025) · Globant iOS Program (2021)</p>
+    <div class="split edu">
+      <div class="panel">
+        <h3 style="margin-bottom:16px">Education</h3>
+        <ul>
+          <li><b>M.S. IT Management</b><span>Tecmilenio</span></li>
+          <li><b>B.S. Computer Engineering</b><span>UASLP</span></li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3 style="margin-bottom:16px">Courses</h3>
+        <ul>
+          <li><b>iOS Lead Essentials</b><span>Essential Developer · 2025</span></li>
+          <li><b>iOS Program</b><span>Globant · 2021</span></li>
+        </ul>
+      </div>
+    </div>
   </div>
 </section>
 
