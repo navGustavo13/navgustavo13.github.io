@@ -83,10 +83,16 @@ h2{font-size:32px;letter-spacing:-.02em}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px}
 .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px;display:flex;flex-direction:column}
 .card .top{display:flex;gap:14px;align-items:center;margin-bottom:14px}
-.icon{width:52px;height:52px;border-radius:13px;display:grid;place-items:center;font-weight:800;font-size:20px;color:#fff;flex-shrink:0}
-.card h3{font-size:18px;line-height:1.25}
+.icon{width:60px;height:60px;border-radius:14px;flex-shrink:0}
+.card h3{font-size:20px;line-height:1.25}
 .card .meta{font-size:12.5px;color:var(--muted)}
-.card p{color:var(--muted);font-size:15px;margin-bottom:16px;flex:1}
+.card .tagline{font-weight:600;font-size:16px;margin-bottom:8px}
+.card p{color:var(--muted);font-size:15px;margin-bottom:16px}
+.card ul{list-style:none;display:grid;gap:8px;align-content:start;margin-bottom:20px;flex:1}
+.card li{position:relative;padding-left:18px;font-size:14.5px;line-height:1.5;color:#c3c9d1}
+.card li::before{content:"";position:absolute;left:0;top:8px;width:7px;height:7px;border-radius:2px;background:var(--accent)}
+.actions{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.actions .btn{justify-content:center;padding:11px 12px}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:18px}
 .chips span{font-size:12px;padding:4px 9px;border-radius:7px;background:var(--surface2);color:#c3c9d1}
 .links{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;font-weight:600}
@@ -225,39 +231,64 @@ footer .about p{color:var(--muted);font-size:14px;margin:8px 0 14px;max-width:30
     <div class="grid">
       <div class="card">
         <div class="top">
-          <div class="icon" style="background:linear-gradient(135deg,#7b6cff,#4f8cff)">G</div>
-          <div><h3>GentleArc: Medication Tracker</h3><div class="meta">Health &amp; Fitness · iPhone &amp; iPad · Free</div></div>
+          <img class="icon" src="/pillmate-legal/assets/icono.png" alt="" width="60" height="60" loading="lazy">
+          <div><h3>GentleArc</h3><div class="meta">Health &amp; Fitness · iPhone &amp; iPad · Free</div></div>
         </div>
-        <p>Local-first medication reminders — no accounts, no cloud. Daily summary, streaks, Home &amp; Lock Screen widget, backup/restore.</p>
-        <div class="chips"><span>SwiftData</span><span>WidgetKit</span><span>Swift Charts</span><span>Clean Arch</span><span>TDD</span><span>Fastlane</span></div>
-        <div class="links">
-          <a href="https://apps.apple.com/mx/app/pillmate-medication-tracker/id6769806046" target="_blank" rel="noopener">App Store</a>
-          <a href="https://navgustavo13.github.io/pillmate-legal/doc/privacy/" target="_blank" rel="noopener">Privacy</a>
+        <div class="tagline">Your medications, organized.</div>
+        <p>A medication tracker that helps people build a routine they can keep. It reminds you of each dose, shows how the day is going at a glance and keeps your records on the device, with no account.</p>
+        <ul>
+          <li>Dose reminders for pills, injections, drops and more</li>
+          <li>Circular daily summary by time of day</li>
+          <li>Weekly adherence charts and streaks</li>
+          <li>Home and Lock Screen widget; backup and restore</li>
+          <li>English, Spanish, Portuguese and French</li>
+        </ul>
+        <div class="chips"><span>SwiftUI</span><span>SwiftData</span><span>WidgetKit</span><span>Swift Charts</span><span>Clean Architecture</span><span>TDD</span><span>Fastlane</span></div>
+        <div class="actions">
+          <a class="btn primary" href="https://apps.apple.com/mx/app/pillmate-medication-tracker/id6769806046" target="_blank" rel="noopener" aria-label="GentleArc on the App Store">App Store</a>
+          <a class="btn" href="https://navgustavo13.github.io/pillmate-legal/" target="_blank" rel="noopener" aria-label="GentleArc website">Website</a>
         </div>
       </div>
 
       <div class="card">
         <div class="top">
-          <div class="icon" style="background:linear-gradient(135deg,#1fb57a,#0d8a5c)">$</div>
+          <img class="icon" src="/simupesos/assets/icon-512.png" alt="" width="60" height="60" loading="lazy">
           <div><h3>SimuPesos</h3><div class="meta">Education · iPhone &amp; iPad · Free</div></div>
         </div>
-        <p>Financial-education simulator to practice ATM and banking-app tasks with fictitious money — for first-time users and older adults in Mexico.</p>
-        <div class="chips"><span>SwiftUI</span><span>Supabase Auth</span><span>MVVM</span><span>Accessibility</span></div>
-        <div class="links">
-          <a href="https://apps.apple.com/mx/app/simupesos/id6818694137" target="_blank" rel="noopener">App Store</a>
-          <a href="https://navgustavo13.github.io/simupesos/conoce/" target="_blank" rel="noopener">Website</a>
+        <div class="tagline">Make mistakes here, not with your money.</div>
+        <p>A financial-education simulator for first-time bank users and older adults in Mexico. They practice ATM and mobile-banking tasks with fictitious money, and the app explains what went wrong.</p>
+        <ul>
+          <li>ATM practice: PIN, withdrawals, deposits and retained cards</li>
+          <li>Step-by-step SPEI transfers with CLABE, card or phone</li>
+          <li>ATM-safety lessons on skimmers, PIN cover and scams</li>
+          <li>First-time mode with read-aloud guidance</li>
+          <li>Guest mode or optional account; Spanish and English</li>
+        </ul>
+        <div class="chips"><span>SwiftUI</span><span>Supabase Auth</span><span>PostgreSQL</span><span>MVVM</span><span>Accessibility</span><span>PDF reports</span></div>
+        <div class="actions">
+          <a class="btn primary" href="https://apps.apple.com/mx/app/simupesos/id6818694137" target="_blank" rel="noopener" aria-label="SimuPesos on the App Store">App Store</a>
+          <a class="btn" href="https://navgustavo13.github.io/simupesos/conoce/" target="_blank" rel="noopener" aria-label="SimuPesos website">Website</a>
         </div>
       </div>
 
       <div class="card">
         <div class="top">
-          <div class="icon" style="background:linear-gradient(135deg,#ff8a3d,#e8553a)">T</div>
-          <div><h3>TramoAfín: tu mejor ruta</h3><div class="meta">Navigation · iPhone · Free</div></div>
+          <img class="icon" src="/tramoafin/icon.png" alt="" width="60" height="60" loading="lazy">
+          <div><h3>TramoAfín</h3><div class="meta">Navigation · iPhone &amp; iPad · Free</div></div>
         </div>
-        <p>Personal transit route assistant that suggests the best route over the connections you’ve saved. Local-first.</p>
-        <div class="chips"><span>SwiftUI</span><span>SwiftData</span><span>Graph routing</span><span>Local-first</span></div>
-        <div class="links">
-          <a href="https://apps.apple.com/mx/app/tramoaf%C3%ADn-tu-mejor-ruta/id6830732755" target="_blank" rel="noopener">App Store</a>
+        <div class="tagline">Your connections, your best route.</div>
+        <p>A personal route assistant built on the trips you already make. Save your places and legs, and it explores the combinations to find the one that fits today. Everything is computed on the device.</p>
+        <ul>
+          <li>Ranks routes by cost, time, comfort, effort or reliability</li>
+          <li>Combines bus, metro, taxi, car, bike and walking legs</li>
+          <li>Limits for budget, time, transfers and distance</li>
+          <li>Compares driving routes by fuel cost, time and km</li>
+          <li>Works offline with no account; Spanish and English</li>
+        </ul>
+        <div class="chips"><span>SwiftUI</span><span>SwiftData</span><span>MapKit</span><span>Graph algorithms</span><span>Clean Architecture</span><span>Android coming soon</span></div>
+        <div class="actions">
+          <a class="btn primary" href="https://apps.apple.com/mx/app/tramoaf%C3%ADn-tu-mejor-ruta/id6830732755" target="_blank" rel="noopener" aria-label="TramoAfín on the App Store">App Store</a>
+          <a class="btn" href="https://navgustavo13.github.io/tramoafin/en/" target="_blank" rel="noopener" aria-label="TramoAfín website">Website</a>
         </div>
       </div>
     </div>
